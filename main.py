@@ -62,8 +62,10 @@ for idx, real_sample in enumerate(X_test[:5]):
     
     hr_val = round(real_sample[0], 2)
     hrv_val = round(real_sample[1], 2)
+    pleth_mean = round(real_sample[2], 4)
+    pleth_var = round(real_sample[3], 5)
     
     if prediction[0] == 1:
-        print(f"Sample #{idx+1} [HR: {hr_val} | HRV: {hrv_val}] -> Status: [ NORMAL ]")
+        print(f"Sample #{idx+1} [HR: {hr_val} | HRV: {hrv_val} | PL_Mean: {pleth_mean} | PL_Var: {pleth_var}] -> Status: [ NORMAL ]")
     else:
-        print(f"Sample #{idx+1} [HR: {hr_val} | HRV: {hrv_val}] -> Status: [ ALERT ]")
+        print(f"Sample #{idx+1} [HR: {hr_val} | HRV: {hrv_val} | PL_Mean: {pleth_mean} | PL_Var: {pleth_var}] -> Status: [ ALERT ]")
